@@ -1,0 +1,40 @@
+img {
+    width: 100%;
+    max-width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+.wrapper {
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+}
+.intro {
+    flex: 1;
+}
+header {
+    text-align: center;
+    text-decoration: none;
+    font-style: italic;
+    color: antiquewhite;
+    background-color: black;
+    padding: 5px;
+    font-size: x-large;
+}
+nav,ul, li,a {
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    padding: 10px;
+}
+body {
+    margin: 0;
+    background-image: url("bg.webp");
+}
+p,h1{
+    color: aliceblue;
+    font-size: larger;
+}
